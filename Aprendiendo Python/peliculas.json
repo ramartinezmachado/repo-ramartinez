@@ -1,0 +1,17 @@
+[
+    {
+        "titulo": "Titanic",
+        "director": "James Cameron",
+        "anio": 1997
+    },
+    {
+        "titulo": "Tonto y Retonto",
+        "director": "Carrely",
+        "anio": 1994
+    },
+    {
+        "titulo": "Rapido y Furioso 9",
+        "director": "Justin Lin",
+        "anio": 2020
+    }
+]
